@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ./setup.sh",
+            "statusMessage": "Setting up Salesforce dev environment..."
+          }
+        ]
+      }
+    ]
+  }
+}
